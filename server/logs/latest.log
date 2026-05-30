@@ -1,0 +1,226 @@
+[08:21:21] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1052-azure (amd64)
+[08:21:21] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.11-116-main@6f71be8 (2026-02-15T19:11:22Z) for Minecraft 1.21.11
+[08:21:21] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[08:21:22] [ServerMain/INFO]: [PluginInitializerManager] Initialized 1 plugin
+[08:21:22] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (1):
+ - playit-gg (0.2.0)
+[08:21:27] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[08:21:29] [ServerMain/INFO]: Loaded 1470 recipes
+[08:21:29] [ServerMain/INFO]: Loaded 1584 advancements
+[08:21:29] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[08:21:30] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 433.9ms
+[08:21:30] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[08:21:30] [Server thread/INFO]: Loading properties
+[08:21:30] [Server thread/INFO]: This server is running Paper version 1.21.11-116-main@6f71be8 (2026-02-15T19:11:22Z) (Implementing API version 1.21.11-R0.1-SNAPSHOT)
+[08:21:30] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[08:21:30] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[08:21:30] [Server thread/INFO]: Using 4 threads for Netty based IO
+[08:21:31] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[08:21:31] [Server thread/INFO]: Default game type: SURVIVAL
+[08:21:31] [Server thread/INFO]: Generating keypair
+[08:21:31] [Server thread/INFO]: Starting Minecraft server on *:25565
+[08:21:32] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[08:21:32] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[08:21:32] [Server thread/INFO]: [playit-gg] Loading server plugin playit-gg v0.2.0
+[08:21:32] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[08:21:32] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[08:21:32] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[08:21:32] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[08:21:32] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[08:21:32] [Server thread/INFO]: Preparing level "world"
+[08:21:32] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] NUMA enable flag is not set; however there is NUMA interaction support for this OS.
+[08:21:32] [Server thread/INFO]: [ca.spottedleaf.moonrise.common.util.MoonriseConstants] Detected 1 NUMA nodes.
+[08:21:32] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[08:21:32] [Server thread/INFO]: Preparing spawn area: 100%
+[08:21:32] [Server thread/INFO]: Prepared spawn area in 1 ms
+[08:21:32] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[08:21:32] [Server thread/INFO]: Preparing spawn area: 100%
+[08:21:32] [Server thread/INFO]: Prepared spawn area in 1 ms
+[08:21:32] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[08:21:32] [Server thread/INFO]: Prepared spawn area in 1 ms
+[08:21:32] [Server thread/INFO]: Done preparing level "world" (0.519s)
+[08:21:32] [Server thread/INFO]: [playit-gg] Enabling playit-gg v0.2.0
+[08:21:33] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret key found, checking
+[08:21:33] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] check secret
+[08:21:34] [Server thread/INFO]: [spark] Starting background profiler...
+[08:21:34] [Server thread/INFO]: Starting remote control listener
+[08:21:34] [Server thread/INFO]: Thread RCON Listener started
+[08:21:34] [Server thread/INFO]: RCON running on 0.0.0.0:12345
+[08:21:34] [Server thread/INFO]: Running delayed init tasks
+[08:21:34] [Server thread/INFO]: [gg.playit.minecraft.PlayitPipelineInjector] injected playit header decoder into server channel: [id: 0xde213a2a, L:/[0:0:0:0:0:0:0:0]:25565]
+[08:21:34] [Server thread/INFO]: [gg.playit.minecraft.PlayitBukkit] playit header decoder injected into server pipeline
+[08:21:34] [Server thread/INFO]: Done (14.142s)! For help, type "help"
+[08:21:34] [Paper Async Task Handler Thread - 1/WARN]: *** You are running an outdated version of Minecraft, which is 2 release(s) and 16 build(s) behind!
+[08:21:34] [Paper Async Task Handler Thread - 1/WARN]: *** Please update to the latest stable version on https://papermc.io/downloads/paper ***
+[08:21:34] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret verified, ready to connect
+[08:21:34] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] keys setup complete, ready to connect
+[08:21:35] [Thread-5/WARN]: [gg.playit.control.ChannelSetup] Got IO error working with :/[2602:fbaf:848:1:0:0:0:1]:5525, error : java.net.SocketException: Network is unreachable
+[08:21:35] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] request queued, waiting 1 second before resend
+[08:21:36] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] found minecraft java tunnel: valley-rick.gl.joinmc.link
+[08:21:36] [Thread-5/INFO]: playit.gg: tunnel setup
+[08:21:36] [Thread-5/INFO]: playit.gg: valley-rick.gl.joinmc.link
+[08:22:08] [Server thread/INFO]: [Not Secure] [Server] hai
+[08:22:15] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62317, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, 109, -14, 76, 4, 50, -89, 8, 106, 23, -5, 55, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, 121, 17, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 5, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, -25, -1, -97, -128, 104, -15, 3, -13, -123, 110, -89, -108, 6, 55, -40, 120], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:22:15] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:22:15] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:22:15] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:22:15] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:22:15] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:22:15] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:22:15] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:22:15] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62317
+[08:22:15] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:22:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62324, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, 116, 9, 16, -104, 113, -89, 8, 106, 23, -5, 70, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, 64, 80, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, -120, 67, -112, -16, 97, 27, -102, -43, -69, 60, 58, -14, 105, 57, 85, -15], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:22:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:22:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:22:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:22:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:22:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:22:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:22:30] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:22:30] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62324
+[08:22:30] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:22:34] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62327, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, 119, 89, 23, 99, -114, -89, 8, 106, 23, -5, 74, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, 6, 109, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, -70, -63, 100, 69, -38, -4, 67, -83, 48, -12, -127, 14, 29, -51, 16, 61], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:22:34] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:22:34] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:22:34] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:22:34] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:22:34] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:22:34] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:22:34] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:22:34] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62327
+[08:22:34] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:23:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62338, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 103, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, -126, 6, 2, 103, -114, -89, 8, 106, 23, -5, 104, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, -10, 110, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 33, 32, 0, -122, 6, 25, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 97, 116, 46, 112, 108, 121, 46, 103, 103, 46, -51, 55, 2, 15, 127, 113, 63, -32, 51, -109, -63, -71, -17, -10, 45, -103, 47, 7, -67], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:23:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:23:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:23:03] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:23:03] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:23:03] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:23:03] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:23:03] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:23:03] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62338
+[08:23:03] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:23:03] [User Authenticator #0/INFO]: UUID of player amang is 0284cc42-c4e8-32c1-8ffa-1fb0709baf78
+[08:23:05] [Server thread/INFO]: amang joined the game
+[08:23:05] [Server thread/INFO]: amang[/101.255.200.227:62338] logged in with entity id 46 at ([world]-20.28133363867951, 98.0, 27.94699870885425)
+[08:23:06] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62344, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, -120, -125, 124, -54, -97, -89, 8, 106, 23, -5, 106, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, -51, 126, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, 54, -34, -7, -34, -11, 20, 53, -93, 91, -25, -42, -33, 86, -92, 53, 28], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:23:06] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:23:06] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:23:06] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:23:06] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:23:06] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:23:06] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:23:06] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:23:06] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62344
+[08:23:06] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:23:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62349, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, -115, -41, 11, 93, 99, -89, 8, 106, 23, -5, 112, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, 32, 66, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 5, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, -29, 23, -9, 72, 2, 90, -67, -123, 112, 54, 33, -16, 48, 10, -117, 26], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:23:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:23:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:23:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:23:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:23:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:23:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:23:12] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:23:12] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62349
+[08:23:12] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:23:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.19:52535, peerAddr=101.255.200.227:62351, claimAddress=209.25.142.2:42760, claimToken=[44, 0, 104, -109, -71, -35, 19, -51, 55, 101, -1, -56, -29, -13, -113, -3, 69, -87, -8, -89, 8, 106, 23, -5, 116, 0, 0, 0, 0, 0, 32, -84, -4, 0, 0, 0, 0, 0, 94, -10, 96, 0, 0, 0, 0, 0, 60, 52, -127, -104, -41, -89, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 34, 33, 0, -122, 6, 26, 118, 97, 108, 108, 101, 121, 45, 114, 105, 99, 107, 46, 103, 108, 46, 106, 111, 105, 110, 109, 99, 46, 108, 105, 110, 107, 99, -35, 1, 108, -110, -102, 105, -62, 72, -70, 79, 90, -36, -92, 126, -85, 101, -109, 24], tunnelServerId=0, tunnelId=3945601, dataCenterId=18, portOffset=0}
+[08:23:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[08:23:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:42760 to claim client
+[08:23:16] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[08:23:16] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[08:23:16] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[08:23:16] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[08:23:16] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[08:23:16] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /101.255.200.227:62351
+[08:23:16] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[08:25:37] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:28:19] [nioEventLoopGroup-2-3/WARN]: [io.netty.channel.DefaultChannelPipeline] An exceptionCaught() event was fired, and it reached at the tail of the pipeline. It usually means the last handler in the pipeline did not handle the exception.
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:399) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.implRead(SocketChannelImpl.java:431) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:489) ~[?:?]
+	at io.netty.buffer.AdaptivePoolingAllocator$AdaptiveByteBuf.setBytes(AdaptivePoolingAllocator.java:1824) ~[netty-buffer-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139) ~[netty-buffer-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:153) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysPlain(NioIoHandler.java:541) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:514) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196) ~[netty-transport-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1193) ~[netty-common-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.2.7.Final.jar:4.2.7.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.2.7.Final.jar:4.2.7.Final]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[08:28:19] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[08:28:19] [Server thread/INFO]: amang lost connection: Disconnected
+[08:28:19] [Server thread/INFO]: amang left the game
+[08:29:37] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:33:38] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:37:38] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:41:38] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:45:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:49:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:53:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[08:57:40] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:01:40] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:05:40] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:09:41] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:13:41] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:17:41] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:21:42] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:25:42] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:29:43] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:33:43] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:37:43] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:41:44] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:45:44] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:49:44] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:53:45] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[09:57:45] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:01:45] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:05:46] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:09:49] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:13:49] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:17:53] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:21:56] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:25:59] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:30:03] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:34:06] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:38:09] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:42:13] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:46:16] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:50:19] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:54:23] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[10:58:26] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:02:29] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:06:33] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:10:36] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:14:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:18:43] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:22:46] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:26:49] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:30:53] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:34:56] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:38:59] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:43:03] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:47:06] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:51:09] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:55:13] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[11:59:16] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:03:19] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:07:23] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:11:26] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:15:29] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:19:33] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:23:36] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:27:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:31:43] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:35:46] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:39:49] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:43:53] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:47:56] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[12:51:59] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
